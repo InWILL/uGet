@@ -16,7 +16,7 @@ resources = gnome.compile_resources(
 
 # Application sources
 ui_sources = files(
-  'DownloadItem.c',
+  'UgtkNode.c',
   'main.c'
 )
 

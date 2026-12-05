@@ -1,5 +1,5 @@
 #include "UgtkApp.h"
-#include "DownloadItem.h"
+#include "UgtkNode.h"
 
 G_MODULE_EXPORT void on_name_setup(GtkSignalListItemFactory *factory, GtkListItem *list_item, gpointer user_data) {
     GtkWidget *label = gtk_label_new(NULL);
@@ -124,7 +124,7 @@ static void app_activate(GtkApplication *app, gpointer user_data) {
     /* Load window XML into the SAME builder. */
     if (!gtk_builder_add_from_resource(
             builder,
-            "/com/uget/gtk4/builder.ui",
+            "/com/uget/gtk4/UgtkNodeView.ui",
             &error)) {
         g_error("Window loading failed: %s", error->message);
     }

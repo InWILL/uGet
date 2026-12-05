@@ -1,4 +1,4 @@
-#include "DownloadItem.h"
+#include "UgtkNode.h"
 
 struct _DownloadItem {
     GObject parent_instance;
