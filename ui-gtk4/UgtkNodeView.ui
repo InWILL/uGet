@@ -149,9 +149,9 @@
                         <object class="GtkMultiSelection">
                         <property name="model">
                         <!-- The data model where items live -->
-                            <object class="GListStore" id="uget_task">
+                            <object class="GListStore" id="uget_node">
                             <!-- Replace with your custom GObject type or GtkStringObject -->
-                            <property name="item-type">DownloadItem</property>
+                            <property name="item-type">UgtkNodeItem</property>
                         </object>
                         </property>
                         </object>
