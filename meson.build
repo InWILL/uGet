@@ -3,4 +3,5 @@ project('uget-gtk4', 'c',
   meson_version: '>=0.63.0',
 )
 
+subdir('uglib')
 subdir('ui-gtk4')
